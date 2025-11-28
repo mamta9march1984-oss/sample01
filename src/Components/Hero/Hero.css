@@ -1,0 +1,46 @@
+/* ----------------------- */
+/*     MOBILE RESPONSIVE    */
+/* ----------------------- */
+
+@media (max-width: 576px) {
+  /* Parent wrapper */
+  .hero-wrapper {
+    padding: 20px 10px !important;
+    text-align: center !important;
+  }
+
+  /* Left text section */
+  .hero-left {
+    align-items: center !important;
+    text-align: center !important;
+    padding: 0 !important;
+  }
+
+  .hero-left h2 {
+    font-size: 20px !important;
+  }
+
+  .hero-left .main-title p {
+    font-size: 9vw !important;
+    line-height: 1.1 !important;
+  }
+
+  .hero-left img.hand-icon {
+    width: 18vw !important;
+    max-width: 80px !important;
+  }
+
+  /* Button */
+  .hero-btn {
+    width: 90% !important;
+    max-width: 280px !important;
+    height: 55px !important;
+    font-size: 18px !important;
+  }
+
+  /* Right section image */
+  .hero-right img {
+    width: 100% !important;
+    max-width: 350px !important;
+  }
+}
